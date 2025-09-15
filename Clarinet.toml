@@ -1,12 +1,15 @@
 [project]
 name = "medical-records-vault"
-description = ""
-authors = []
+description = "A secure healthcare platform for patient-controlled medical records"
+authors = ["davejohn1"]
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.patient-vault]
+path = "contracts/patient-vault.clar"
+
+[contracts.provider-gateway]
+path = "contracts/provider-gateway.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
